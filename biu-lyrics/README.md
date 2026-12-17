@@ -52,9 +52,10 @@ when its current state is allowed by your visibility settings.
 | --- | --- |
 | Left click | Switch between lyrics and track information in the default display mode. |
 | Right click | Pause or resume playback. |
-| Scroll up / down | Next / previous track. |
+| Scroll up | Show lyrics 250 ms later on this track. |
+| Scroll down | Show lyrics 250 ms earlier on this track. |
 | Back / forward mouse button | Previous / next track. |
-| Middle click | Open the widget's settings. |
+| Middle click | Show the current track's offset, lyrics source and duration details. |
 
 The media controls follow Noctalia's active player. Change their bindings in
 the widget's **Actions** settings. The bar only updates rapidly while a visible
@@ -147,8 +148,10 @@ noctalia msg plugin onez3r0/biu-lyrics:service all offset 1500   # set it to +1.
 noctalia msg plugin onez3r0/biu-lyrics:service all offset reset
 ```
 
-Bind the first two to keys for quick adjustments; each change shows the new
-offset in the OSD.
+Scrolling over the bar widget uses the same adjustments. Each step shows the
+total offset in milliseconds and applies to both the bar and desktop lyrics.
+If scrolling has no effect, reset the two scroll actions to their defaults
+in the widget's **Actions** settings.
 
 ### Which source was used
 

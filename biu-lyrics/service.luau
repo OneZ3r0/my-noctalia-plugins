@@ -1335,7 +1335,7 @@ function onConfigChanged()
 end
 
 local function formatOffset(offsetMs)
-  return string.format("%+.1f s", offsetMs / 1000)
+  return string.format("%+d ms", offsetMs)
 end
 
 -- noctalia msg plugin onez3r0/biu-lyrics:service all offset +250|-250|<ms>|reset

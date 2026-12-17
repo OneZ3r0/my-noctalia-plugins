@@ -26,10 +26,11 @@ entry = "bar.luau"
 
   [widget.actions]
   right = "media toggle"
+  middle = "plugin onez3r0/biu-lyrics:service all status"
   back = "media previous"
   forward = "media next"
-  scroll_up = "media next"
-  scroll_down = "media previous"
+  scroll_up = "plugin onez3r0/biu-lyrics:service all offset -250"
+  scroll_down = "plugin onez3r0/biu-lyrics:service all offset +250"
 
   [[widget.setting]]
   key = "display_mode"

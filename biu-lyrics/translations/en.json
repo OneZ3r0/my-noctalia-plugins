@@ -7,7 +7,7 @@
   "ipc": {
     "offset": "Lyrics offset {value}",
     "offset_usage": "Use offset +MS, offset -MS, offset MS or offset reset",
-    "status": "{title}\nSource: {source}\nRecording: {recording} s, track: {track} s\nOffset: {offset}",
+    "status": "Offset: {offset}\n{title}\nSource: {source}\nRecording: {recording} s, track: {track} s",
     "title": "Biu Lyrics",
     "unknown": "Unknown command: {event}"
   },
