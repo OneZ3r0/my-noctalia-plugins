@@ -1,0 +1,98 @@
+{
+  "bar": {
+    "next": "下一句：{text}",
+    "show_lyrics": "点击显示歌词",
+    "show_track": "点击显示歌曲信息"
+  },
+  "ipc": {
+    "offset": "歌词偏移 {value}",
+    "offset_usage": "请使用 offset +MS、offset -MS、offset MS 或 offset reset，MS 表示毫秒数",
+    "status": "歌词偏移：{offset}\n{title}\n歌词来源：{source}\n原曲时长：{recording} 秒，播放时长：{track} 秒",
+    "title": "Biu Lyrics",
+    "unknown": "未知命令：{event}"
+  },
+  "settings": {
+    "active_color": {
+      "description": "当前歌词已唱部分的颜色",
+      "label": "高亮颜色"
+    },
+    "auto_size": {
+      "description": "在水平状态栏中，根据文字长度自动调整组件宽度，保持在设定的范围内",
+      "label": "自动调整宽度"
+    },
+    "bar_color": {
+      "description": "歌词尚未唱到的部分使用的颜色",
+      "label": "歌词颜色"
+    },
+    "bar_width": {
+      "description": "设置组件在水平状态栏中的固定宽度（像素），悬停时可查看完整歌词",
+      "label": "宽度"
+    },
+    "color": {
+      "description": "当前行以外的歌词和状态提示使用的颜色",
+      "label": "文字颜色"
+    },
+    "display_mode": {
+      "description": "选择显示歌词、歌曲信息，或点击在两者之间切换",
+      "label": "显示模式",
+      "options": {
+        "lyrics": "歌词",
+        "toggle": "点击切换",
+        "track": "歌曲信息"
+      }
+    },
+    "font_size": {
+      "description": "设置字号（像素），超出组件宽度的文字以省略号结尾",
+      "label": "字号"
+    },
+    "hide_when_idle": {
+      "description": "播放器暂停或停止播放时隐藏组件",
+      "label": "暂停或停止时隐藏"
+    },
+    "hide_when_loading": {
+      "description": "查找歌词时隐藏组件",
+      "label": "加载时隐藏"
+    },
+    "hide_when_no_lyrics": {
+      "description": "未找到歌词或播放纯音乐时隐藏组件",
+      "label": "无歌词时隐藏"
+    },
+    "hide_when_no_media": {
+      "description": "没有活动的媒体播放器时隐藏组件",
+      "label": "无播放器时隐藏"
+    },
+    "line_count": {
+      "description": "设置同时显示的歌词行数，可选 1 至 15 行",
+      "label": "显示行数"
+    },
+    "max_width": {
+      "description": "自动调整宽度时允许的最大宽度（像素），超出的文字以省略号结尾",
+      "label": "最大宽度"
+    },
+    "min_width": {
+      "description": "自动调整宽度时允许的最小宽度（像素），不能超过最大宽度",
+      "label": "最小宽度"
+    },
+    "shadow": {
+      "description": "为文字添加阴影",
+      "label": "文字阴影"
+    },
+    "show_glyph": {
+      "description": "在歌词旁显示麦克风图标，垂直状态栏始终显示该图标",
+      "label": "显示图标"
+    },
+    "width": {
+      "description": "设置每行歌词的宽度（像素）",
+      "label": "宽度"
+    }
+  },
+  "status": {
+    "error": "歌词加载失败",
+    "instrumental": "纯音乐",
+    "interlude": "间奏",
+    "loading": "正在加载歌词…",
+    "not_found": "未找到歌词",
+    "nothing-playing": "暂无播放内容",
+    "offline": "离线模式下无法获取歌词"
+  }
+}
