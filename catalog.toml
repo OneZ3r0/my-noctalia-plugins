@@ -1,0 +1,11 @@
+[[plugin]]
+id = "onez3r0/biu-lyrics"
+name = "Biu Lyrics"
+version = "1.0.0"
+plugin_api = 51
+author = "onez3r0"
+license = "MIT"
+dependencies = []
+tags = ["music", "media", "desktop", "bar"]
+icon = "microphone-2"
+description = "Synced desktop and bar lyrics with song and artist detection for Biu video titles."
